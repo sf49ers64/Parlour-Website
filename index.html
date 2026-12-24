@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" data-finish="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Parlour Suite — Classic Offline Android Tabletop Games</title>
+  <meta
+    name="description"
+    content="Five classic offline tabletop game apps for Android: Parlour Jigsaw, Solitaire, Board Games, Casino (play chips only), and Cards. No ads, no accounts, open source under GPL v3.0."
+  />
+  <meta property="og:title" content="The Parlour Suite — Classic Offline Android Tabletop Games" />
+  <meta
+    property="og:description"
+    content="Pull up a chair at a green baize table. Five ad-free, fully offline Android tabletop games with signed APK releases on GitHub."
+  />
+  <meta property="og:image" content="assets/banners/jigsaw.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/icons/jigsaw.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="The Parlour Suite home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-text">
+          <span class="brand-title">The Parlour Suite</span>
+          <span class="brand-sub">Classic Android Tabletop</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#games">Games</a>
+        <a href="#mentors">Mentors</a>
+        <a href="#craft">Parlour Standard</a>
+        <a href="#install">Install APK</a>
+      </nav>
+
+      <div class="finish-picker" role="group" aria-label="Table felt finish">
+        <span class="finish-picker-label">Table</span>
+        <button type="button" class="finish-swatch" data-finish="emerald" aria-label="Emerald Baize" title="Emerald Baize" aria-pressed="true"></button>
+        <button type="button" class="finish-swatch" data-finish="crimson" aria-label="Crimson Velvet" title="Crimson Velvet" aria-pressed="false"></button>
+        <button type="button" class="finish-swatch" data-finish="navy" aria-label="Admiralty Navy" title="Admiralty Navy" aria-pressed="false"></button>
+        <button type="button" class="finish-swatch" data-finish="walnut" aria-label="Walnut Study" title="Walnut Study" aria-pressed="false"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-frame">
+          <div class="hero-grid">
+            <div>
+              <p class="hero-kicker">Android 7.0+ · Open Source · Offline First</p>
+              <h1>Classic tabletop games, back on green baize.</h1>
+              <p class="hero-lead">
+                Inspired by vintage parlour PC game packs, the Parlour Suite brings jigsaws,
+                solitaire, board games, play-chip casino tables, and classic card games to Android—with
+                warm timber craft, chamber music, and friendly mentors at your elbow.
+              </p>
+
+              <div class="hero-actions">
+                <a id="hero-browse-btn" class="btn btn-primary" href="#games">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  Browse &amp; Download APKs
+                </a>
+                <a id="hero-install-btn" class="btn btn-secondary" href="#install">How to Install</a>
+              </div>
+
+              <div class="hero-facts" aria-label="Suite highlights">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  Zero ads or trackers
+                </span>
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  No account required
+                </span>
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  100% offline
+                </span>
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                  25+ classic games across 5 apps
+                </span>
+              </div>
+            </div>
+
+            <aside class="hero-showcase" aria-label="Quick links to all five Parlour apps">
+              <div class="showcase-header">
+                <span class="showcase-title">In the Parlour Hall</span>
+                <span class="showcase-count">5 Android Apps</span>
+              </div>
+              <ul id="hero-showcase-list" class="showcase-list"></ul>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Games Collection -->
+    <section id="games" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">The Collection</p>
+            <h2 class="section-title">Five apps, one quiet room.</h2>
+            <p class="section-desc">
+              Every download links directly to the latest signed APK on GitHub Releases. New versions
+              install right over older ones and keep your saved games and settings.
+            </p>
+          </div>
+          <div id="release-sync-status" class="sync-status" data-state="checking" aria-live="polite">
+            Checking latest GitHub releases…
+          </div>
+        </div>
+
+        <div id="games-grid" class="games-grid"></div>
+      </div>
+    </section>
+
+    <!-- Meet the Mentors -->
+    <section id="mentors" class="section mentors-band">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Across Every Table</p>
+            <h2 class="section-title">Meet your Parlour mentors &amp; rivals.</h2>
+            <p class="section-desc">
+              Whether you want a gentle hint on a 500-piece jigsaw, a club-level match of Chess or
+              Cribbage, or a High Roller host at the Blackjack table, three familiar faces await across
+              the whole suite.
+            </p>
+          </div>
+        </div>
+
+        <div id="mentors-grid" class="mentors-grid"></div>
+      </div>
+    </section>
+
+    <!-- Parlour Standard -->
+    <section id="craft" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Built With Care</p>
+            <h2 class="section-title">The Parlour standard.</h2>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card">
+            <h3>Truly Offline &amp; Ad-Free</h3>
+            <p>
+              No banners, no countdown timers, no sign-in walls, and no internet permissions required.
+              Play on a flight, on the couch, or anywhere else.
+            </p>
+          </article>
+          <article class="principle-card">
+            <h3>Four Signature Finishes</h3>
+            <p>
+              Switch any table between Emerald Baize, Crimson Velvet, Admiralty Navy, and Walnut Study.
+              Try the four swatches in the header above to preview each palette.
+            </p>
+          </article>
+          <article class="principle-card">
+            <h3>Chamber &amp; Classical Audio</h3>
+            <p>
+              Every app opens with the Grand Parlour Overture and pairs tactile tabletop sound effects
+              with relaxing offline background music.
+            </p>
+          </article>
+          <article class="principle-card">
+            <h3>Open Source on GitHub</h3>
+            <p>
+              Built in Kotlin and Jetpack Compose with automated GitHub Actions builds. Inspect the
+              source, file issues, or compile your own APK anytime.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Guide -->
+    <section id="install" class="section">
+      <div class="container">
+        <div class="install-box">
+          <p class="section-eyebrow">Getting Started</p>
+          <h2 class="section-title">How to install on Android</h2>
+          <p class="section-desc">
+            The Parlour Suite is distributed directly via signed GitHub Release APKs—no app store
+            account needed.
+          </p>
+
+          <ol class="install-steps">
+            <li class="install-step">
+              <span class="step-num">1</span>
+              <h3>Download the APK</h3>
+              <p>
+                Tap <strong>Download APK</strong> on any game card above to grab the latest signed
+                release straight from GitHub.
+              </p>
+            </li>
+            <li class="install-step">
+              <span class="step-num">2</span>
+              <h3>Open &amp; Allow Once</h3>
+              <p>
+                Open the downloaded <code>.apk</code> file. If Android prompts you, allow your browser
+                or file manager to install unknown apps.
+              </p>
+            </li>
+            <li class="install-step">
+              <span class="step-num">3</span>
+              <h3>Keep Your Progress</h3>
+              <p>
+                Every official release is signed with the same key, so future updates install cleanly
+                over your existing copy without losing saved games.
+              </p>
+            </li>
+          </ol>
+
+          <div class="install-note">
+            <span>Requires Android 7.0 (API 24) or later.</span>
+            <span>Parlour - Casino uses play chips only—zero real money or purchases.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">The Parlour Suite</h3>
+          <p class="footer-copy">
+            Crafted by <a href="https://github.com/sf49ers64" target="_blank" rel="noopener">sf49ers64</a>
+            with the help of AI coding tools—plainly stated, tested on real Android devices, and shared
+            freely with the community.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Repositories</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/sf49ers64/Parlour-Jigsaw" target="_blank" rel="noopener">Parlour - Jigsaw</a></li>
+            <li><a href="https://github.com/sf49ers64/Parlour-Solitaire" target="_blank" rel="noopener">Parlour - Solitaire</a></li>
+            <li><a href="https://github.com/sf49ers64/Parlour-Games" target="_blank" rel="noopener">Parlour - Board Games</a></li>
+            <li><a href="https://github.com/sf49ers64/Parlour-Casino" target="_blank" rel="noopener">Parlour - Casino</a></li>
+            <li><a href="https://github.com/sf49ers64/Parlour-Cards" target="_blank" rel="noopener">Parlour - Cards</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Site &amp; License</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/sf49ers64/Parlour-Website" target="_blank" rel="noopener">Website Source (GitHub Pages)</a></li>
+            <li><a href="https://github.com/sf49ers64/Parlour-Jigsaw/blob/main/LICENSE" target="_blank" rel="noopener">GNU GPL v3.0 License</a></li>
+            <li><a href="#install">Android Install Guide</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>No cookies · No analytics · No tracking scripts</span>
+        <span>Live APK release versions fetched directly from GitHub Releases</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Release Notes & Game Details Modal -->
+  <div id="details-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" data-open="false">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div class="modal-head-left">
+          <img id="modal-icon" class="game-icon" src="assets/icons/jigsaw.png" alt="" />
+          <div>
+            <h3 id="modal-title" class="game-title">Parlour Game</h3>
+            <p id="modal-subtitle" class="mentor-role"></p>
+          </div>
+        </div>
+        <button id="modal-close-btn" type="button" class="modal-close" aria-label="Close details">&times;</button>
+      </div>
+
+      <div class="modal-section">
+        <h4>Highlights</h4>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4 id="modal-release-heading">Latest Release Notes</h4>
+        <div id="modal-release-notes" class="modal-release-notes"></div>
+      </div>
+
+      <div class="modal-actions">
+        <a id="modal-download-btn" class="btn btn-primary" href="#" rel="noopener">Download Latest APK</a>
+        <a id="modal-releases-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener">All Releases on GitHub</a>
+        <a id="modal-repo-link" class="btn btn-ghost" href="#" target="_blank" rel="noopener">View Source</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/games-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
