@@ -115,6 +115,7 @@ window.PARLOUR_GAMES = [
   {
     slug: "cards",
     repo: "Parlour-Cards",
+    webUrl: "https://sf49ers64.github.io/Parlour-Cards/",
     title: "Parlour - Cards",
     tagline: "Six traditional card games & Pass & Play",
     description:
@@ -133,7 +134,7 @@ window.PARLOUR_GAMES = [
       apkName: "parlour-cards-v9.4.apk",
       apkUrl: "https://github.com/sf49ers64/Parlour-Cards/releases/download/v9.4/parlour-cards-v9.4.apk",
       apkMb: "15.1 MB",
-      notes: "Latest signed Android APK release with six traditional card games, Pass & Play privacy cover, and three parlour rivals."
+      notes: "Latest signed Android APK release with six traditional card games, Pass & Play privacy cover, three parlour rivals, and instant browser play."
     }
   }
 ];
