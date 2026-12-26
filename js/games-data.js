@@ -90,6 +90,7 @@ window.PARLOUR_GAMES = [
   {
     slug: "casino",
     repo: "Parlour-Casino",
+    webUrl: "https://sf49ers64.github.io/Parlour-Casino/",
     title: "Parlour - Casino",
     tagline: "Six classic casino tables — play chips only",
     description:
@@ -103,12 +104,12 @@ window.PARLOUR_GAMES = [
       "Choose your host to set table stakes (10–100, 25–250, or 100–1,000 chips) and poker AI strength."
     ],
     fallback: {
-      tag: "v7.4",
-      published: "2026-12-23",
-      apkName: "Parlour-Casino-v7.4.apk",
-      apkUrl: "https://github.com/sf49ers64/Parlour-Casino/releases/download/v7.4/Parlour-Casino-v7.4.apk",
+      tag: "v7.5",
+      published: "2026-12-26",
+      apkName: "Parlour-Casino-v7.5.apk",
+      apkUrl: "https://github.com/sf49ers64/Parlour-Casino/releases/download/v7.5/Parlour-Casino-v7.5.apk",
       apkMb: "14.6 MB",
-      notes: "Latest signed Android APK release with six play-chip casino table games and three hosts."
+      notes: "Latest signed Android APK release with six play-chip casino table games, three hosts, and instant browser play."
     }
   },
   {
