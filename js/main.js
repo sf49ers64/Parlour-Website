@@ -81,12 +81,23 @@
 
       meta.append(name, sub);
 
+      const badges = document.createElement("span");
+      badges.className = "showcase-badges";
+
+      if (game.webUrl) {
+        const webBadge = document.createElement("span");
+        webBadge.className = "showcase-web-badge";
+        webBadge.textContent = "Web";
+        badges.appendChild(webBadge);
+      }
+
       const ver = document.createElement("span");
       ver.className = "showcase-ver";
       ver.id = `showcase-ver-${game.slug}`;
       ver.textContent = rel.tag;
+      badges.appendChild(ver);
 
-      link.append(icon, meta, ver);
+      link.append(icon, meta, badges);
       li.appendChild(link);
       list.appendChild(li);
     }
@@ -113,6 +124,23 @@
     return svg;
   }
 
+  function createPlayWebSvg() {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("width", "17");
+    svg.setAttribute("height", "17");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "2.1");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    svg.innerHTML =
+      '<circle cx="12" cy="12" r="10"/>' +
+      '<polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none"/>';
+    return svg;
+  }
+
   function renderGamesGrid() {
     const grid = document.getElementById("games-grid");
     if (!grid) return;
@@ -134,7 +162,7 @@
       banner.className = "game-banner";
       banner.src = game.banner;
       banner.alt = `${game.title} parlour table preview`;
-      banner.loading = "lazy";
+      banner.decoding = "async";
       banner.width = 960;
       banner.height = 536;
 
@@ -193,6 +221,26 @@
       // Footer actions
       const footer = document.createElement("div");
       footer.className = "game-footer";
+
+      if (game.webUrl) {
+        const webBtn = document.createElement("a");
+        webBtn.className = "btn btn-web game-web-btn";
+        webBtn.id = `web-btn-${game.slug}`;
+        webBtn.href = game.webUrl;
+        webBtn.target = "_blank";
+        webBtn.rel = "noopener";
+
+        const webMain = document.createElement("span");
+        webMain.className = "game-download-main";
+        webMain.append(createPlayWebSvg(), document.createTextNode("Play in Browser"));
+
+        const webMeta = document.createElement("span");
+        webMeta.className = "game-download-meta";
+        webMeta.textContent = "Instant · Web";
+
+        webBtn.append(webMain, webMeta);
+        footer.appendChild(webBtn);
+      }
 
       const dlBtn = document.createElement("a");
       dlBtn.className = "btn btn-primary game-download-btn";
@@ -428,6 +476,17 @@
 
     document.getElementById("modal-release-heading").textContent = `Release Notes (${rel.tag})`;
     document.getElementById("modal-release-notes").textContent = rel.notes;
+
+    const webBtn = document.getElementById("modal-web-btn");
+    if (webBtn) {
+      if (game.webUrl) {
+        webBtn.href = game.webUrl;
+        webBtn.hidden = false;
+      } else {
+        webBtn.href = "#";
+        webBtn.hidden = true;
+      }
+    }
 
     const dlBtn = document.getElementById("modal-download-btn");
     dlBtn.href = rel.apkUrl;

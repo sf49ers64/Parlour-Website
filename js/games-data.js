@@ -7,43 +7,45 @@ window.PARLOUR_GAMES = [
   {
     slug: "jigsaw",
     repo: "Parlour-Jigsaw",
+    webUrl: "https://sf49ers64.github.io/Parlour-Jigsaw/",
     title: "Parlour - Jigsaw",
-    tagline: "Interlocking puzzles & classical piano",
+    tagline: "Interlocking puzzles & solo classical piano",
     description:
-      "Pull up a chair at a green baize table and assemble 50 hand-picked artworks—or any photo from your own gallery—from a 9-piece warm-up to a 500-piece Grand Salon, backed by 44 minutes of public-domain classical music.",
+      "Pull up a chair at a green baize table and assemble 50 hand-picked artworks, expansion packs, or your own photos—from a 9-piece warm-up to a 500-piece Grand Salon, backed by a calm solo-piano soundtrack.",
     icon: "assets/icons/jigsaw.png",
     banner: "assets/banners/jigsaw.webp",
     roster: [
       "50 Built-in Artworks",
       "Your Own Photos",
+      "Expansion Packs",
       "9 to 500 Pieces",
-      "Optional Rotation",
-      "44-Min Classical Soundtrack"
+      "Solo Piano Soundtrack"
     ],
     highlights: [
       "Real interlocking tabs cut fresh every game, with piece joining anywhere on the board.",
       "Sorting tools: edge-only filter, loose-piece sweep, finished preview, and faint board guide.",
-      "Pinch-to-zoom with flush board bounds and multi-puzzle auto-save.",
-      "12 full-length public-domain classical pieces (Satie, Debussy, Chopin, Bach, Schubert, Beethoven, Brahms) plus the Grand Parlour Overture."
+      "Pinch-to-zoom with flush board bounds, multi-puzzle auto-save, and ZIP expansion pack support on Android.",
+      "12 full-length public-domain solo-piano pieces (Bach, Satie, Debussy, Chopin, Schumann, Beethoven, Brahms) plus the Grand Parlour Overture."
     ],
     fallback: {
-      tag: "v9.19",
-      published: "2026-12-24",
-      apkName: "Parlour-Jigsaw-v9.19.apk",
-      apkUrl: "https://github.com/sf49ers64/Parlour-Jigsaw/releases/download/v9.19/Parlour-Jigsaw-v9.19.apk",
-      apkMb: "90.9 MB",
-      notes: "Replaced the short gameplay music loops with 12 full-length public-domain classical pieces (~44 minutes total, 100% offline) while keeping the Grand Parlour Overture on the main menu."
+      tag: "v9.23",
+      published: "2026-12-25",
+      apkName: "Parlour-Jigsaw-v9.23.apk",
+      apkUrl: "https://github.com/sf49ers64/Parlour-Jigsaw/releases/download/v9.23/Parlour-Jigsaw-v9.23.apk",
+      apkMb: "92.7 MB",
+      notes: "Includes 12 full-length public-domain solo-piano pieces, ZIP Expansion Pack support on Android, and instant WebAssembly browser play."
     }
   },
   {
     slug: "solitaire",
     repo: "Parlour-Solitaire",
+    webUrl: "https://sf49ers64.github.io/Parlour-Solitaire/",
     title: "Parlour - Solitaire",
     tagline: "Six vintage patience card games on baize",
     description:
       "Inspired by classic Hoyle parlour card packs. Six timeless solitaire variants in one cosy room with single-tap moves, 50-step undo, auto-complete, dead-deal detection, and a four-colour deck option.",
     icon: "assets/icons/solitaire.png",
-    banner: "assets/banners/solitaire.webp",
+    banner: "assets/banners/solitaire.jpg",
     roster: ["Klondike", "FreeCell", "Yukon", "Pyramid", "TriPeaks", "Aces Up"],
     highlights: [
       "Klondike (Draw 1 & Draw 3), FreeCell, Yukon, Pyramid, TriPeaks, and Aces Up—all with built-in rules.",
@@ -57,12 +59,13 @@ window.PARLOUR_GAMES = [
       apkName: "Parlour-Solitaire-v9.8.apk",
       apkUrl: "https://github.com/sf49ers64/Parlour-Solitaire/releases/download/v9.8/Parlour-Solitaire-v9.8.apk",
       apkMb: "24.5 MB",
-      notes: "Latest signed Android APK release with six solitaire games, four table finishes, mentors, and original parlour soundtrack."
+      notes: "Latest signed Android APK release with six solitaire games, four table finishes, mentors, original parlour soundtrack, and instant browser play."
     }
   },
   {
     slug: "games",
     repo: "Parlour-Games",
+    webUrl: "https://sf49ers64.github.io/Parlour-Games/",
     title: "Parlour - Board Games",
     tagline: "Six classic tabletop boards vs AI or a friend",
     description:
@@ -76,12 +79,12 @@ window.PARLOUR_GAMES = [
       "Move hints, undo support, optional board coordinates, and built-in rulebooks."
     ],
     fallback: {
-      tag: "v8.9",
-      published: "2026-12-23",
-      apkName: "Parlour-Games-v8.9.apk",
-      apkUrl: "https://github.com/sf49ers64/Parlour-Games/releases/download/v8.9/Parlour-Games-v8.9.apk",
-      apkMb: "22.6 MB",
-      notes: "Latest signed Android APK release featuring six classic board games, three AI skill tiers, and local Pass & Play."
+      tag: "v8.10",
+      published: "2026-12-26",
+      apkName: "Parlour-Games-v8.10.apk",
+      apkUrl: "https://github.com/sf49ers64/Parlour-Games/releases/download/v8.10/Parlour-Games-v8.10.apk",
+      apkMb: "26.0 MB",
+      notes: "Latest signed Android APK release featuring six classic board games, three AI skill tiers, local Pass & Play, and instant browser play."
     }
   },
   {
